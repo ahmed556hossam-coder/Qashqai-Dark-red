@@ -1,11 +1,7 @@
-name: Test 
-
-on: 
-  push: 
-  workflow_dispatch: 
-
-jobs: 
+name:test
+on:[push,workflow_dispatch]
+jobs:
   test:
-      runs-on:
+    runs-on:
     steps:
-                  run: echo "YAML works" 
+      -run:
