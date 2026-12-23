@@ -1,7 +1,12 @@
 name: Test 
- 
+
+on: 
+  push: 
+  workflow_dispatch: 
+
 jobs: 
   test: 
     runs-on: ubuntu-latest 
-    steps: 
-      - run: echo "YAML works" 
+        steps: 
+          - name: Test 
+                  run: echo "YAML works" 
